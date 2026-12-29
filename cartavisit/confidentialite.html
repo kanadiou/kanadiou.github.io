@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cartavisit : règles de confidentialité</title>
+<meta name="description" content="Ce que l’application Cartavisit fait des données : où elles sont gardées, ce qui sort du téléphone et comment les effacer.">
+<link rel="icon" href="icone.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <img src="icone.png" alt="">
+    <div>
+      <h1>Règles de confidentialité</h1>
+      <div class="doux">Application Cartavisit, à jour le 29 décembre 2026</div>
+    </div>
+  </header>
+
+  <div class="encart">
+    <p><strong>En bref.</strong> Ton carnet est enregistré sur ton téléphone. Nous n’avons pas de serveur et ne recevons ni tes contacts, ni tes photos, ni tes notes. Il n’y a pas de publicité, et rien n’est vendu.</p>
+  </div>
+
+  <h2>Ce qui est gardé sur le téléphone</h2>
+  <ul>
+    <li>Les coordonnées de tes contacts et de tes propres cartes</li>
+    <li>Les photos des cartes et les portraits que tu ajoutes</li>
+    <li>Tes notes, le suivi, le journal et les relances</li>
+    <li>Tes réglages et tes messages types</li>
+  </ul>
+
+  <h2>Lecture des cartes</h2>
+  <p>Le texte d’une carte est lu sur le téléphone, avec un outil de Google nommé ML Kit. La photo et le texte lu ne sont pas envoyés pour cette lecture. ML Kit et les services Google du téléphone peuvent toutefois transmettre à Google des mesures techniques : modèle d’appareil, version de l’application, performances, erreurs. Voir <a href="https://developers.google.com/ml-kit/terms">les conditions de ML Kit</a>.</p>
+
+  <h2>Synchronisation, si tu l’actives</h2>
+  <p>Tes contacts, tes cartes, leurs photos, leurs notes et leur suivi sont alors copiés dans l’espace que tu as choisi, pour les retrouver sur tes autres téléphones.</p>
+  <h2>Utilisation du compte Google</h2>
+  <ul>
+    <li><strong>Accès demandé :</strong> uniquement le dossier de Google Drive réservé à Cartavisit (<code>drive.appdata</code>). L’application ne peut ni voir ni modifier tes autres fichiers.</li>
+    <li><strong>Usage :</strong> lire et écrire dans ce dossier les données de ton carnet, pour la synchronisation et rien d’autre.</li>
+    <li><strong>Adresse du compte :</strong> elle est gardée sur le téléphone, pour afficher le compte connecté. L’application ne voit jamais ton mot de passe Google.</li>
+    <li><strong>Partage :</strong> ces données circulent directement entre ton téléphone et Google. Elles ne sont ni transmises à nous ou à d’autres, ni vendues, ni utilisées pour de la publicité ou pour entraîner une intelligence artificielle.</li>
+  </ul>
+  <p>Google traite les fichiers de ton Drive selon ses <a href="https://policies.google.com/privacy?hl=fr">propres règles</a>.</p>
+  <h2>Serveur WebDAV</h2>
+  <p>Les données vont directement du téléphone au serveur que tu indiques, par une connexion chiffrée. L’adresse, l’identifiant et le mot de passe sont gardés dans le coffre chiffré du téléphone.</p>
+
+  <h2>Ce qui sort quand tu le demandes</h2>
+  <ul>
+    <li><strong>Recherche d’une société :</strong> le texte cherché est envoyé au service public français <a href="https://recherche-entreprises.api.gouv.fr">recherche-entreprises.api.gouv.fr</a>.</li>
+    <li><strong>Boutons d’une fiche</strong> (appel, WhatsApp, email, itinéraire, LinkedIn, societe.com…) : l’application ou le site ouvert reçoit l’information nécessaire, comme le numéro, l’adresse ou le nom, et le texte du message que tu as préparé.</li>
+    <li><strong>Partage, export et sauvegarde :</strong> le fichier va là où tu l’envoies. Le QR code et la fiche envoyée ne contiennent que des coordonnées, jamais tes notes ni le suivi. L’export Excel et la sauvegarde, eux, les contiennent.</li>
+  </ul>
+
+  <h2>Autorisations du téléphone</h2>
+  <ul>
+    <li><strong>Appareil photo :</strong> photographier des cartes et scanner des QR codes.</li>
+    <li><strong>Photos :</strong> utiliser les images que tu choisis.</li>
+    <li><strong>Notifications :</strong> afficher tes relances. Elles sont programmées sur le téléphone, sans serveur.</li>
+  </ul>
+
+  <h2>Garder et effacer les données</h2>
+  <p>Tes données restent sur le téléphone tant que tu ne les effaces pas. Tu peux supprimer un contact, plusieurs, ou tout le carnet dans l’application. Désinstaller Cartavisit efface ce qui se trouve sur ce téléphone.</p>
+  <p>Les copies en ligne s’effacent à part. Arrête d’abord la synchronisation sur tous tes téléphones, puis :</p>
+  <ul>
+    <li><strong>Google Drive</strong>, sur ordinateur : Paramètres, « Gérer les applications », Cartavisit, « Options », « Supprimer les données d’application masquées » ;</li>
+    <li><strong>serveur WebDAV</strong> : supprime le dossier <code>Cartavisit</code>.</li>
+  </ul>
+  <p>Tu peux aussi retirer l’accès de Cartavisit depuis <a href="https://myaccount.google.com/connections">ton compte Google</a>.</p>
+
+  <h2>Les personnes de ton carnet</h2>
+  <p>Tu choisis les contacts que tu enregistres. Si l’un d’eux te demande de voir, de corriger ou d’effacer ses informations, tu peux le faire depuis sa fiche. Nous ne pouvons pas le faire à ta place, car nous n’avons pas accès à ton carnet.</p>
+
+  <h2>Changements et questions</h2>
+  <p>Si ces règles changent, cette page sera mise à jour, avec une nouvelle date. Pour toute question : <a href="mailto:kanadiou@gmail.com">kanadiou@gmail.com</a>.</p>
+</main>
+<footer><a href="index.html">Retour à la présentation de Cartavisit</a></footer>
+</body>
+</html>
